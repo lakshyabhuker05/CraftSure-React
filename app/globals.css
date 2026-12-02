@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-ivory-50 text-navy-900 antialiased;
+  }
+}
+
+/* Subtle custom scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f8f4ec;
+}
+::-webkit-scrollbar-thumb {
+  background: #d4af37;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #b8922a;
+}
+
+/* Leaflet map container overrides */
+.leaflet-container {
+  font-family: inherit;
+  z-index: 1;
+}
+
+.craft-popup .leaflet-popup-content-wrapper {
+  background: #fdfbf7;
+  color: #0f172a;
+  border-radius: 14px;
+  border: 1px solid #e2d5be;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.18);
+  padding: 2px;
+}
+
+.craft-popup .leaflet-popup-tip {
+  background: #fdfbf7;
+}

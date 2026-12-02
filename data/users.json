@@ -1,0 +1,62 @@
+[
+  {
+    "id": "usr_admin_01",
+    "name": "Dr. Ananya Deshmukh",
+    "email": "admin@craftsure.in",
+    "passwordHash": "$2a$10$NWI7lUpdFEjKVTyR267sDef9yCQZjjlZiQpoGWSBieN2S.ixULc0y",
+    "role": "admin",
+    "district": "New Delhi",
+    "state": "Delhi",
+    "phone": "+91-98100-11220",
+    "status": "active",
+    "createdAt": "2026-08-04T13:30:44.472Z"
+  },
+  {
+    "id": "usr_artisan_01",
+    "name": "Haji Abdul Rashid",
+    "email": "artisan@craftsure.in",
+    "passwordHash": "$2a$10$YqCA2mJymN9syxBoTYf.0.4idqaUqSaDsuzVG9cZ1FJJ8H6MgJ8qm",
+    "role": "artisan",
+    "district": "Varanasi",
+    "state": "Uttar Pradesh",
+    "phone": "+91-94152-33410",
+    "status": "active",
+    "createdAt": "2026-08-14T13:30:44.472Z"
+  },
+  {
+    "id": "usr_artisan_02",
+    "name": "Meenakshi Sundaram",
+    "email": "meenakshi@craftsure.in",
+    "passwordHash": "$2a$10$BdZA1Mpt.6IGByLZ0yIzHOkO4PzvF7HWSWToxpISbPYzz0BDzyApG",
+    "role": "artisan",
+    "district": "Kanchipuram",
+    "state": "Tamil Nadu",
+    "phone": "+91-94431-88219",
+    "status": "active",
+    "createdAt": "2026-08-26T13:30:44.472Z"
+  },
+  {
+    "id": "usr_artisan_03",
+    "name": "Raghavendra Rao",
+    "email": "raghav@craftsure.in",
+    "passwordHash": "$2a$10$LIx/zVufpLJ.vS3knMwj2u/0wc2C0.kJopiCuTXsaRE601ad4eibG",
+    "role": "artisan",
+    "district": "Ramanagara",
+    "state": "Karnataka",
+    "phone": "+91-98450-44512",
+    "status": "active",
+    "createdAt": "2026-09-01T13:30:44.472Z"
+  },
+  {
+    "id": "usr_buyer_01",
+    "name": "Aarav Sharma",
+    "email": "buyer@craftsure.in",
+    "passwordHash": "$2a$10$Ut3u.zAWWdaZxKJOEjpJnuPIpawTS/rB5PN2WJLYzCHlXc3DLIdQ2",
+    "role": "buyer",
+    "district": "Jaipur",
+    "state": "Rajasthan",
+    "phone": "+91-98290-77611",
+    "status": "active",
+    "createdAt": "2026-09-18T13:30:44.472Z"
+  }
+]

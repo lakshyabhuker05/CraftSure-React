@@ -1,0 +1,122 @@
+[
+  {
+    "id": "gi_01",
+    "giName": "Banaras Brocades and Sarees",
+    "giClass": "Class 24 / Class 25 (Textiles & Clothing)",
+    "region": "Varanasi, Mirzapur, Chandauli, Bhadohi, Jaunpur & Azamgarh (Uttar Pradesh)",
+    "giTagStatus": "GI-Recognized Craft (Sample Reference)",
+    "registryReferenceNote": "Sample reference entry representing the Banaras Brocades and Sarees Geographical Indication. Confirm active Authorized User details on the official IP India GI Registry.",
+    "officialRegistryUrl": "https://search.ipindia.gov.in/GIRPublic/",
+    "verificationDisclaimer": "Sample reference record for educational and ODOP discovery. Not an official government certificate.",
+    "verifiedByAdmin": true,
+    "updatedAt": "2026-10-03T13:30:44.472Z"
+  },
+  {
+    "id": "gi_02",
+    "giName": "Channapatna Toys and Dolls",
+    "giClass": "Class 28 (Toys & Games)",
+    "region": "Channapatna, Ramanagara District (Karnataka)",
+    "giTagStatus": "GI-Recognized Craft (Sample Reference)",
+    "registryReferenceNote": "Sample reference entry for Channapatna lacquerware wooden toys. Verify Authorized User registration directly with the IP India GI Registry.",
+    "officialRegistryUrl": "https://search.ipindia.gov.in/GIRPublic/",
+    "verificationDisclaimer": "Sample reference record for educational and ODOP discovery. Not an official government certificate.",
+    "verifiedByAdmin": true,
+    "updatedAt": "2026-10-05T13:30:44.472Z"
+  },
+  {
+    "id": "gi_03",
+    "giName": "Madhubani Paintings",
+    "giClass": "Class 16 (Paintings & Paper Arts)",
+    "region": "Mithila Region – Madhubani & Darbhanga (Bihar)",
+    "giTagStatus": "GI-Recognized Craft (Sample Reference)",
+    "registryReferenceNote": "Sample reference entry for traditional Madhubani Paintings. Confirm current GI details via IP India GI Registry.",
+    "officialRegistryUrl": "https://search.ipindia.gov.in/GIRPublic/",
+    "verificationDisclaimer": "Sample reference record for educational and ODOP discovery. Not an official government certificate.",
+    "verifiedByAdmin": true,
+    "updatedAt": "2026-10-08T13:30:44.472Z"
+  },
+  {
+    "id": "gi_04",
+    "giName": "Blue Pottery of Jaipur",
+    "giClass": "Class 21 (Household Ceramic & Pottery)",
+    "region": "Jaipur District (Rajasthan)",
+    "giTagStatus": "GI-Recognized Craft (Sample Reference)",
+    "registryReferenceNote": "Sample reference entry for quartz-based Jaipur Blue Pottery. Confirm GI Authorized Users via IP India GI Registry.",
+    "officialRegistryUrl": "https://search.ipindia.gov.in/GIRPublic/",
+    "verificationDisclaimer": "Sample reference record for educational and ODOP discovery. Not an official government certificate.",
+    "verifiedByAdmin": true,
+    "updatedAt": "2026-10-13T13:30:44.472Z"
+  },
+  {
+    "id": "gi_05",
+    "giName": "Kashmir Pashmina",
+    "giClass": "Class 24 / Class 25 (Hand-Spun Cashmere Textiles)",
+    "region": "Kashmir Valley (Jammu and Kashmir)",
+    "giTagStatus": "GI-Recognized Craft (Sample Reference)",
+    "registryReferenceNote": "Sample reference entry for hand-spun, hand-woven Kashmir Pashmina. Authentic GI pieces often carry Pashmina Testing & Quality Certification markings.",
+    "officialRegistryUrl": "https://search.ipindia.gov.in/GIRPublic/",
+    "verificationDisclaimer": "Sample reference record for educational and ODOP discovery. Not an official government certificate.",
+    "verifiedByAdmin": true,
+    "updatedAt": "2026-10-15T13:30:44.472Z"
+  },
+  {
+    "id": "gi_06",
+    "giName": "Kancheepuram Silk",
+    "giClass": "Class 24 / Class 25 (Mulberry Silk Sarees)",
+    "region": "Kanchipuram District (Tamil Nadu)",
+    "giTagStatus": "GI-Recognized Craft (Sample Reference)",
+    "registryReferenceNote": "Sample reference entry for three-ply mulberry silk sarees woven in Kanchipuram with pure zari borders.",
+    "officialRegistryUrl": "https://search.ipindia.gov.in/GIRPublic/",
+    "verificationDisclaimer": "Sample reference record for educational and ODOP discovery. Not an official government certificate.",
+    "verifiedByAdmin": true,
+    "updatedAt": "2026-10-18T13:30:44.472Z"
+  },
+  {
+    "id": "gi_07",
+    "giName": "Saharanpur Wood Craft",
+    "giClass": "Class 20 (Carved Wood Furniture & Decor)",
+    "region": "Saharanpur District (Uttar Pradesh)",
+    "giTagStatus": "GI-Recognized Craft (Sample Reference)",
+    "registryReferenceNote": "Sample reference entry for Saharanpur carved sheesham wood craft and brass-inlaid jaali work.",
+    "officialRegistryUrl": "https://search.ipindia.gov.in/GIRPublic/",
+    "verificationDisclaimer": "Sample reference record for educational and ODOP discovery. Not an official government certificate.",
+    "verifiedByAdmin": true,
+    "updatedAt": "2026-10-23T13:30:44.472Z"
+  },
+  {
+    "id": "gi_08",
+    "giName": "Bastar Dhokra",
+    "giClass": "Class 6 / Class 20 (Non-Ferrous Metal Castings)",
+    "region": "Bastar & Kondagaon Region (Chhattisgarh)",
+    "giTagStatus": "GI-Recognized Craft (Sample Reference)",
+    "registryReferenceNote": "Sample reference entry for Bastar lost-wax Dhokra metal art.",
+    "officialRegistryUrl": "https://search.ipindia.gov.in/GIRPublic/",
+    "verificationDisclaimer": "Sample reference record for educational and ODOP discovery. Not an official government certificate.",
+    "verifiedByAdmin": true,
+    "updatedAt": "2026-10-25T13:30:44.472Z"
+  },
+  {
+    "id": "gi_09",
+    "giName": "Pochampally Ikat",
+    "giClass": "Class 24 / Class 25 (Resist-Dyed Textiles)",
+    "region": "Yadadri Bhuvanagiri / Bhoodan Pochampally (Telangana)",
+    "giTagStatus": "GI-Recognized Craft (Sample Reference)",
+    "registryReferenceNote": "Sample reference entry for Pochampally Ikat tie-and-dye handloom weaves.",
+    "officialRegistryUrl": "https://search.ipindia.gov.in/GIRPublic/",
+    "verificationDisclaimer": "Sample reference record for educational and ODOP discovery. Not an official government certificate.",
+    "verifiedByAdmin": true,
+    "updatedAt": "2026-10-28T13:30:44.472Z"
+  },
+  {
+    "id": "gi_10",
+    "giName": "Kolhapuri Chappal",
+    "giClass": "Class 25 (Handcrafted Leather Footwear)",
+    "region": "Kolhapur, Sangli, Satara & Solapur (Maharashtra) and Border Districts (Karnataka)",
+    "giTagStatus": "GI-Recognized Craft (Sample Reference)",
+    "registryReferenceNote": "Sample reference entry for vegetable-tanned Kolhapuri leather chappals.",
+    "officialRegistryUrl": "https://search.ipindia.gov.in/GIRPublic/",
+    "verificationDisclaimer": "Sample reference record for educational and ODOP discovery. Not an official government certificate.",
+    "verifiedByAdmin": true,
+    "updatedAt": "2026-10-31T13:30:44.472Z"
+  }
+]

@@ -1,0 +1,32 @@
+# Dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# Next.js build output
+/.next/
+/out/
+
+# Production
+/build
+
+# Runtime & Secrets
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Uploaded runtime user files & local generated db backups
+/public/uploads/*
+!/public/uploads/.gitkeep
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.zip

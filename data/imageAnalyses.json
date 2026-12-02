@@ -1,0 +1,491 @@
+[
+  {
+    "id": "ANL-2026-1001",
+    "userId": "usr_buyer_01",
+    "imageUrl": "/images/crafts/banarasi-saree.jpg",
+    "originalFileName": "banarasi_brocade_sample.jpg",
+    "predictedCategory": "Handloom & Textiles",
+    "possibleCraftName": "Banarasi Saree",
+    "possibleDistrict": "Varanasi",
+    "possibleState": "Uttar Pradesh",
+    "visualSimilarityScore": 91,
+    "resultStatus": "Strong visual match",
+    "confidenceLevel": "High",
+    "extractedFeatures": {
+      "dimensions": "960 x 720px",
+      "dominantSwatches": [
+        {
+          "hex": "#8b1e24",
+          "label": "Deep Maroon",
+          "ratio": 0.42
+        },
+        {
+          "hex": "#d4af37",
+          "label": "Antique Gold / Saffron",
+          "ratio": 0.28
+        },
+        {
+          "hex": "#3a1414",
+          "label": "Deep Charcoal / Obsidian",
+          "ratio": 0.18
+        }
+      ],
+      "edgeDensityPct": 34,
+      "textureEntropyPct": 79,
+      "symmetryPct": 71,
+      "saturationPct": 62,
+      "brightnessPct": 48,
+      "warmthIndex": 0.44
+    },
+    "patternObservations": [
+      "Dominant crimson silk & antique gold zari composition detected.",
+      "High visual edge density (34%) indicating dense kadhua brocade motif repetition."
+    ],
+    "materialIndicators": [
+      "Sheen and texture entropy align visually with Katan mulberry silk and metallic zari."
+    ],
+    "techniqueIndicators": [
+      "Consistent visually with Kadhua pit-loom brocade weaving from Varanasi, Uttar Pradesh."
+    ],
+    "matchingReferences": [
+      {
+        "productId": "prod_01",
+        "slug": "banarasi-saree",
+        "name": "Banarasi Saree",
+        "category": "Handloom & Textiles",
+        "district": "Varanasi",
+        "state": "Uttar Pradesh",
+        "image": "/images/crafts/banarasi-saree.jpg",
+        "similarityScore": 91,
+        "breakdown": {
+          "colorSimilarity": 93,
+          "textureSimilarity": 90,
+          "structuralSimilarity": 89
+        },
+        "giStatus": "GI-Recognized Craft (Sample Reference)"
+      }
+    ],
+    "giInformation": {
+      "id": "gi_01",
+      "giName": "Banaras Brocades and Sarees",
+      "giClass": "Class 24 / Class 25 (Textiles & Clothing)",
+      "region": "Varanasi, Mirzapur, Chandauli, Bhadohi, Jaunpur & Azamgarh (Uttar Pradesh)",
+      "giTagStatus": "GI-Recognized Craft (Sample Reference)",
+      "registryReferenceNote": "Sample reference entry representing the Banaras Brocades and Sarees Geographical Indication. Confirm active Authorized User details on the official IP India GI Registry.",
+      "officialRegistryUrl": "https://search.ipindia.gov.in/GIRPublic/",
+      "verificationDisclaimer": "Sample reference record for educational and ODOP discovery. Not an official government certificate.",
+      "verifiedByAdmin": true,
+      "updatedAt": "2026-10-03T13:30:44.472Z"
+    },
+    "verificationLimitations": [
+      "Visual similarity indicates appearance resemblance only—not official GI or Silk Mark certification."
+    ],
+    "reviewedByAdmin": false,
+    "flaggedForReview": false,
+    "createdAt": "2026-10-18T13:30:44.472Z"
+  },
+  {
+    "id": "ANL-2026-1002",
+    "userId": "usr_buyer_01",
+    "imageUrl": "/images/crafts/blue-pottery.jpg",
+    "originalFileName": "jaipur_vase_query.jpg",
+    "predictedCategory": "Pottery & Ceramics",
+    "possibleCraftName": "Blue Pottery",
+    "possibleDistrict": "Jaipur",
+    "possibleState": "Rajasthan",
+    "visualSimilarityScore": 88,
+    "resultStatus": "Strong visual match",
+    "confidenceLevel": "High",
+    "extractedFeatures": {
+      "dimensions": "960 x 720px",
+      "dominantSwatches": [
+        {
+          "hex": "#1d4ed8",
+          "label": "Cobalt / Royal Blue",
+          "ratio": 0.36
+        },
+        {
+          "hex": "#f8fafc",
+          "label": "Warm Ivory / Cream",
+          "ratio": 0.38
+        },
+        {
+          "hex": "#0ea5a4",
+          "label": "Peacock Teal / Turquoise",
+          "ratio": 0.16
+        }
+      ],
+      "edgeDensityPct": 19,
+      "textureEntropyPct": 68,
+      "symmetryPct": 78,
+      "saturationPct": 54,
+      "brightnessPct": 72,
+      "warmthIndex": -0.32
+    },
+    "patternObservations": [
+      "Cool cobalt and turquoise pigment dominance on luminous ivory quartz glaze."
+    ],
+    "materialIndicators": [
+      "Smooth reflective glaze profile consistent with Jaipur quartz-based pottery."
+    ],
+    "techniqueIndicators": [
+      "Consistent visually with cobalt & copper-oxide hand-painted glazing in Jaipur, Rajasthan."
+    ],
+    "matchingReferences": [
+      {
+        "productId": "prod_04",
+        "slug": "blue-pottery",
+        "name": "Blue Pottery",
+        "category": "Pottery & Ceramics",
+        "district": "Jaipur",
+        "state": "Rajasthan",
+        "image": "/images/crafts/blue-pottery.jpg",
+        "similarityScore": 88,
+        "breakdown": {
+          "colorSimilarity": 91,
+          "textureSimilarity": 86,
+          "structuralSimilarity": 85
+        },
+        "giStatus": "GI-Recognized Craft (Sample Reference)"
+      }
+    ],
+    "giInformation": {
+      "id": "gi_04",
+      "giName": "Blue Pottery of Jaipur",
+      "giClass": "Class 21 (Household Ceramic & Pottery)",
+      "region": "Jaipur District (Rajasthan)",
+      "giTagStatus": "GI-Recognized Craft (Sample Reference)",
+      "registryReferenceNote": "Sample reference entry for quartz-based Jaipur Blue Pottery. Confirm GI Authorized Users via IP India GI Registry.",
+      "officialRegistryUrl": "https://search.ipindia.gov.in/GIRPublic/",
+      "verificationDisclaimer": "Sample reference record for educational and ODOP discovery. Not an official government certificate.",
+      "verifiedByAdmin": true,
+      "updatedAt": "2026-10-13T13:30:44.472Z"
+    },
+    "verificationLimitations": [
+      "Visual similarity indicates appearance resemblance only—not official GI certification."
+    ],
+    "reviewedByAdmin": true,
+    "flaggedForReview": false,
+    "createdAt": "2026-10-31T13:30:44.472Z"
+  },
+  {
+    "id": "ANL-2026-1003",
+    "userId": "usr_buyer_01",
+    "imageUrl": "/images/crafts/madhubani-painting.jpg",
+    "originalFileName": "mithila_artwork_scan.jpg",
+    "predictedCategory": "Folk Painting",
+    "possibleCraftName": "Madhubani Painting",
+    "possibleDistrict": "Madhubani",
+    "possibleState": "Bihar",
+    "visualSimilarityScore": 84,
+    "resultStatus": "Strong visual match",
+    "confidenceLevel": "Moderate-High",
+    "extractedFeatures": {
+      "dimensions": "960 x 720px",
+      "dominantSwatches": [
+        {
+          "hex": "#f5efe2",
+          "label": "Natural Stone / Linen",
+          "ratio": 0.31
+        },
+        {
+          "hex": "#d64527",
+          "label": "Crimson / Vermilion",
+          "ratio": 0.22
+        },
+        {
+          "hex": "#1e1e1e",
+          "label": "Deep Charcoal / Obsidian",
+          "ratio": 0.21
+        }
+      ],
+      "edgeDensityPct": 39,
+      "textureEntropyPct": 84,
+      "symmetryPct": 74,
+      "saturationPct": 58,
+      "brightnessPct": 65,
+      "warmthIndex": 0.25
+    },
+    "patternObservations": [
+      "High-density ink linework and double-border framing consistent with Kachni/Bharni Madhubani."
+    ],
+    "materialIndicators": [
+      "Matte paper grain with natural mineral color contrast."
+    ],
+    "techniqueIndicators": [
+      "Consistent visually with bamboo-nib outlining and natural pigment infill from Madhubani, Bihar."
+    ],
+    "matchingReferences": [
+      {
+        "productId": "prod_03",
+        "slug": "madhubani-painting",
+        "name": "Madhubani Painting",
+        "category": "Folk Painting",
+        "district": "Madhubani",
+        "state": "Bihar",
+        "image": "/images/crafts/madhubani-painting.jpg",
+        "similarityScore": 84,
+        "breakdown": {
+          "colorSimilarity": 85,
+          "textureSimilarity": 87,
+          "structuralSimilarity": 80
+        },
+        "giStatus": "GI-Recognized Craft (Sample Reference)"
+      }
+    ],
+    "giInformation": {
+      "id": "gi_03",
+      "giName": "Madhubani Paintings",
+      "giClass": "Class 16 (Paintings & Paper Arts)",
+      "region": "Mithila Region – Madhubani & Darbhanga (Bihar)",
+      "giTagStatus": "GI-Recognized Craft (Sample Reference)",
+      "registryReferenceNote": "Sample reference entry for traditional Madhubani Paintings. Confirm current GI details via IP India GI Registry.",
+      "officialRegistryUrl": "https://search.ipindia.gov.in/GIRPublic/",
+      "verificationDisclaimer": "Sample reference record for educational and ODOP discovery. Not an official government certificate.",
+      "verifiedByAdmin": true,
+      "updatedAt": "2026-10-08T13:30:44.472Z"
+    },
+    "verificationLimitations": [
+      "Cannot verify natural vs synthetic pigment composition from RGB photo alone."
+    ],
+    "reviewedByAdmin": false,
+    "flaggedForReview": false,
+    "createdAt": "2026-11-14T13:30:44.472Z"
+  },
+  {
+    "id": "ANL-2026-1004",
+    "userId": "usr_buyer_01",
+    "imageUrl": "/images/crafts/pashmina-craft.jpg",
+    "originalFileName": "cashmere_border_closeup.jpg",
+    "predictedCategory": "Handloom & Textiles",
+    "possibleCraftName": "Pashmina Craft",
+    "possibleDistrict": "Srinagar",
+    "possibleState": "Jammu and Kashmir",
+    "visualSimilarityScore": 67,
+    "resultStatus": "Possible visual match",
+    "confidenceLevel": "Moderate",
+    "extractedFeatures": {
+      "dimensions": "960 x 720px",
+      "dominantSwatches": [
+        {
+          "hex": "#ebe4d5",
+          "label": "Warm Ivory / Cream",
+          "ratio": 0.45
+        },
+        {
+          "hex": "#786f64",
+          "label": "Muted Slate Gray",
+          "ratio": 0.29
+        },
+        {
+          "hex": "#b8764f",
+          "label": "Terracotta / Burnt Sienna",
+          "ratio": 0.14
+        }
+      ],
+      "edgeDensityPct": 22,
+      "textureEntropyPct": 71,
+      "symmetryPct": 63,
+      "saturationPct": 24,
+      "brightnessPct": 68,
+      "warmthIndex": 0.08
+    },
+    "patternObservations": [
+      "Neutral ivory-and-charcoal wool tones with subtle terracotta border detailing."
+    ],
+    "materialIndicators": [
+      "Soft matte texture resembles Pashmina wool; micron fiber testing is required to distinguish pure Changthangi wool from viscose/merino blends."
+    ],
+    "techniqueIndicators": [
+      "Possible Sozni needlework pattern alignment from Srinagar cluster."
+    ],
+    "matchingReferences": [
+      {
+        "productId": "prod_05",
+        "slug": "pashmina-craft",
+        "name": "Pashmina Craft",
+        "category": "Handloom & Textiles",
+        "district": "Srinagar",
+        "state": "Jammu and Kashmir",
+        "image": "/images/crafts/pashmina-craft.jpg",
+        "similarityScore": 67,
+        "breakdown": {
+          "colorSimilarity": 72,
+          "textureSimilarity": 66,
+          "structuralSimilarity": 62
+        },
+        "giStatus": "GI-Recognized Craft (Sample Reference)"
+      }
+    ],
+    "giInformation": {
+      "id": "gi_05",
+      "giName": "Kashmir Pashmina",
+      "giClass": "Class 24 / Class 25 (Hand-Spun Cashmere Textiles)",
+      "region": "Kashmir Valley (Jammu and Kashmir)",
+      "giTagStatus": "GI-Recognized Craft (Sample Reference)",
+      "registryReferenceNote": "Sample reference entry for hand-spun, hand-woven Kashmir Pashmina. Authentic GI pieces often carry Pashmina Testing & Quality Certification markings.",
+      "officialRegistryUrl": "https://search.ipindia.gov.in/GIRPublic/",
+      "verificationDisclaimer": "Sample reference record for educational and ODOP discovery. Not an official government certificate.",
+      "verifiedByAdmin": true,
+      "updatedAt": "2026-10-15T13:30:44.472Z"
+    },
+    "verificationLimitations": [
+      "Pashmina fiber fineness (12-16 microns) cannot be verified optically from standard photographs."
+    ],
+    "reviewedByAdmin": false,
+    "flaggedForReview": true,
+    "createdAt": "2026-11-23T13:30:44.472Z"
+  },
+  {
+    "id": "ANL-2026-1005",
+    "userId": "usr_buyer_01",
+    "imageUrl": "/images/crafts/channapatna-toys.jpg",
+    "originalFileName": "wooden_top_market_photo.jpg",
+    "predictedCategory": "Woodcraft & Toys",
+    "possibleCraftName": "Channapatna Toys",
+    "possibleDistrict": "Ramanagara",
+    "state": "Karnataka",
+    "visualSimilarityScore": 82,
+    "resultStatus": "Strong visual match",
+    "confidenceLevel": "Moderate-High",
+    "extractedFeatures": {
+      "dimensions": "960 x 720px",
+      "dominantSwatches": [
+        {
+          "hex": "#c83e2b",
+          "label": "Crimson / Vermilion",
+          "ratio": 0.25
+        },
+        {
+          "hex": "#e5a922",
+          "label": "Antique Gold / Saffron",
+          "ratio": 0.22
+        },
+        {
+          "hex": "#2d6a4f",
+          "label": "Emerald / Forest Green",
+          "ratio": 0.19
+        }
+      ],
+      "edgeDensityPct": 16,
+      "textureEntropyPct": 64,
+      "symmetryPct": 76,
+      "saturationPct": 67,
+      "brightnessPct": 64,
+      "warmthIndex": 0.34
+    },
+    "patternObservations": [
+      "Glossy banded primary lacquer hues across smooth turned cylindrical forms."
+    ],
+    "materialIndicators": [
+      "Specular surface highlights match lacquered Hale wood finishes."
+    ],
+    "techniqueIndicators": [
+      "Consistent visually with lathe turning and natural lac coating in Ramanagara, Karnataka."
+    ],
+    "matchingReferences": [
+      {
+        "productId": "prod_02",
+        "slug": "channapatna-toys",
+        "name": "Channapatna Toys",
+        "category": "Woodcraft & Toys",
+        "district": "Ramanagara",
+        "state": "Karnataka",
+        "image": "/images/crafts/channapatna-toys.jpg",
+        "similarityScore": 82,
+        "breakdown": {
+          "colorSimilarity": 86,
+          "textureSimilarity": 80,
+          "structuralSimilarity": 79
+        },
+        "giStatus": "GI-Recognized Craft (Sample Reference)"
+      }
+    ],
+    "giInformation": {
+      "id": "gi_02",
+      "giName": "Channapatna Toys and Dolls",
+      "giClass": "Class 28 (Toys & Games)",
+      "region": "Channapatna, Ramanagara District (Karnataka)",
+      "giTagStatus": "GI-Recognized Craft (Sample Reference)",
+      "registryReferenceNote": "Sample reference entry for Channapatna lacquerware wooden toys. Verify Authorized User registration directly with the IP India GI Registry.",
+      "officialRegistryUrl": "https://search.ipindia.gov.in/GIRPublic/",
+      "verificationDisclaimer": "Sample reference record for educational and ODOP discovery. Not an official government certificate.",
+      "verifiedByAdmin": true,
+      "updatedAt": "2026-10-05T13:30:44.472Z"
+    },
+    "verificationLimitations": [
+      "Visual gloss cannot distinguish natural vegetable-dyed lac from synthetic acrylic paint."
+    ],
+    "reviewedByAdmin": false,
+    "flaggedForReview": false,
+    "createdAt": "2026-11-28T13:30:44.472Z"
+  },
+  {
+    "id": "ANL-2026-1006",
+    "userId": "usr_buyer_01",
+    "imageUrl": "/images/crafts/dhokra-metal.jpg",
+    "originalFileName": "brass_artifact_uncertain.jpg",
+    "predictedCategory": "Unclassified / Uncertain",
+    "possibleCraftName": "No Strong Reference Match",
+    "possibleDistrict": "Undetermined",
+    "possibleState": "Undetermined",
+    "visualSimilarityScore": 46,
+    "resultStatus": "Insufficient evidence",
+    "confidenceLevel": "Low",
+    "extractedFeatures": {
+      "dimensions": "960 x 720px",
+      "dominantSwatches": [
+        {
+          "hex": "#171b22",
+          "label": "Deep Charcoal / Obsidian",
+          "ratio": 0.56
+        },
+        {
+          "hex": "#b47d28",
+          "label": "Warm Brass / Mustard",
+          "ratio": 0.24
+        }
+      ],
+      "edgeDensityPct": 14,
+      "textureEntropyPct": 48,
+      "symmetryPct": 81,
+      "saturationPct": 38,
+      "brightnessPct": 29,
+      "warmthIndex": 0.12
+    },
+    "patternObservations": [
+      "Dark background dominance reduced motif contrast around the artifact edges."
+    ],
+    "materialIndicators": [
+      "Metallic ochre specular reflections present, but surface coil texture is partially obscured."
+    ],
+    "techniqueIndicators": [
+      "Insufficient visual clarity to confirm lost-wax Dhokra wire coiling."
+    ],
+    "matchingReferences": [
+      {
+        "productId": "prod_08",
+        "slug": "dhokra-metal-craft",
+        "name": "Dhokra Metal Craft",
+        "category": "Metal Craft",
+        "district": "Bastar",
+        "state": "Chhattisgarh",
+        "image": "/images/crafts/dhokra-metal.jpg",
+        "similarityScore": 46,
+        "breakdown": {
+          "colorSimilarity": 48,
+          "textureSimilarity": 44,
+          "structuralSimilarity": 47
+        },
+        "giStatus": "GI-Recognized Craft (Sample Reference)"
+      }
+    ],
+    "giInformation": null,
+    "verificationLimitations": [
+      "Low brightness and heavy shadow coverage limited feature extraction. Retake photo in diffuse daylight."
+    ],
+    "reviewedByAdmin": false,
+    "flaggedForReview": true,
+    "createdAt": "2026-11-30T13:30:44.472Z"
+  }
+]

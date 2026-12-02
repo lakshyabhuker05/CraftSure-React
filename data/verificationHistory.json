@@ -1,0 +1,79 @@
+[
+  {
+    "id": "ver_ANL-2026-1001",
+    "analysisId": "ANL-2026-1001",
+    "userId": "usr_buyer_01",
+    "craftName": "Banarasi Saree",
+    "category": "Handloom & Textiles",
+    "district": "Varanasi",
+    "state": "Uttar Pradesh",
+    "similarityScore": 91,
+    "resultStatus": "Strong visual match",
+    "flaggedForReview": false,
+    "createdAt": "2026-10-18T13:30:44.472Z"
+  },
+  {
+    "id": "ver_ANL-2026-1002",
+    "analysisId": "ANL-2026-1002",
+    "userId": "usr_buyer_01",
+    "craftName": "Blue Pottery",
+    "category": "Pottery & Ceramics",
+    "district": "Jaipur",
+    "state": "Rajasthan",
+    "similarityScore": 88,
+    "resultStatus": "Strong visual match",
+    "flaggedForReview": false,
+    "createdAt": "2026-10-31T13:30:44.472Z"
+  },
+  {
+    "id": "ver_ANL-2026-1003",
+    "analysisId": "ANL-2026-1003",
+    "userId": "usr_buyer_01",
+    "craftName": "Madhubani Painting",
+    "category": "Folk Painting",
+    "district": "Madhubani",
+    "state": "Bihar",
+    "similarityScore": 84,
+    "resultStatus": "Strong visual match",
+    "flaggedForReview": false,
+    "createdAt": "2026-11-14T13:30:44.472Z"
+  },
+  {
+    "id": "ver_ANL-2026-1004",
+    "analysisId": "ANL-2026-1004",
+    "userId": "usr_buyer_01",
+    "craftName": "Pashmina Craft",
+    "category": "Handloom & Textiles",
+    "district": "Srinagar",
+    "state": "Jammu and Kashmir",
+    "similarityScore": 67,
+    "resultStatus": "Possible visual match",
+    "flaggedForReview": true,
+    "createdAt": "2026-11-23T13:30:44.472Z"
+  },
+  {
+    "id": "ver_ANL-2026-1005",
+    "analysisId": "ANL-2026-1005",
+    "userId": "usr_buyer_01",
+    "craftName": "Channapatna Toys",
+    "category": "Woodcraft & Toys",
+    "district": "Ramanagara",
+    "similarityScore": 82,
+    "resultStatus": "Strong visual match",
+    "flaggedForReview": false,
+    "createdAt": "2026-11-28T13:30:44.472Z"
+  },
+  {
+    "id": "ver_ANL-2026-1006",
+    "analysisId": "ANL-2026-1006",
+    "userId": "usr_buyer_01",
+    "craftName": "No Strong Reference Match",
+    "category": "Unclassified / Uncertain",
+    "district": "Undetermined",
+    "state": "Undetermined",
+    "similarityScore": 46,
+    "resultStatus": "Insufficient evidence",
+    "flaggedForReview": true,
+    "createdAt": "2026-11-30T13:30:44.472Z"
+  }
+]

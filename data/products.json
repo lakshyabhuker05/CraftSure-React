@@ -1,0 +1,525 @@
+[
+  {
+    "id": "prod_01",
+    "slug": "banarasi-saree",
+    "name": "Banarasi Saree",
+    "category": "Handloom & Textiles",
+    "district": "Varanasi",
+    "state": "Uttar Pradesh",
+    "coordinates": [
+      25.3176,
+      82.9739
+    ],
+    "odopDesignated": true,
+    "odopNotes": "Flagship ODOP silk textile heritage product of Varanasi district.",
+    "giStatus": "GI-Recognized Craft (Sample Reference)",
+    "giRecordId": "gi_01",
+    "materials": [
+      "Katan Mulberry Silk",
+      "Gold & Silver Zari Threads",
+      "Natural Silk Warp"
+    ],
+    "techniques": [
+      "Kadhua Pit-Loom Brocade",
+      "Jala & Naksha Patterning",
+      "Meenakari Weft Inlay"
+    ],
+    "culturalSignificance": "Woven in Varanasi for centuries, Banarasi silk brocades feature Mughal-inspired floral kalga, bel, and shikargah motifs treasured in Indian bridal and ceremonial heritage.",
+    "visualSignature": {
+      "referenceColors": [
+        "#8b1e24",
+        "#d4af37",
+        "#3a1414"
+      ],
+      "motifKeywords": [
+        "zari floral brocade",
+        "paisley kalga",
+        "ornate gold border",
+        "crimson silk sheen"
+      ],
+      "patternType": "Dense Brocade Floral Weave"
+    },
+    "image": "/images/crafts/banarasi-saree.jpg",
+    "artisanId": "art_01",
+    "verificationStatus": "verified",
+    "submittedByUserId": "usr_artisan_01",
+    "views": 428,
+    "analysisMatchesCount": 19,
+    "createdAt": "2026-08-19T13:30:44.472Z",
+    "updatedAt": "2026-11-20T13:30:44.472Z"
+  },
+  {
+    "id": "prod_02",
+    "slug": "channapatna-toys",
+    "name": "Channapatna Toys",
+    "category": "Woodcraft & Toys",
+    "district": "Ramanagara",
+    "state": "Karnataka",
+    "coordinates": [
+      12.6518,
+      77.2067
+    ],
+    "odopDesignated": true,
+    "odopNotes": "ODOP wooden craft cluster centered in Channapatna, Ramanagara district.",
+    "giStatus": "GI-Recognized Craft (Sample Reference)",
+    "giRecordId": "gi_02",
+    "materials": [
+      "Ivory Wood (Wrightia tinctoria / Hale)",
+      "Natural Lac Resin",
+      "Vegetable Dyes"
+    ],
+    "techniques": [
+      "Lathe Wood Turning",
+      "Friction Lacquer Application",
+      "Screw-Pine Leaf Buffing"
+    ],
+    "culturalSignificance": "Known as the Toy Town of Karnataka, Channapatna artisans transform seasoned Hale wood into glossy, child-safe heirloom dolls and spinning tops using natural lac and plant pigments.",
+    "visualSignature": {
+      "referenceColors": [
+        "#c83e2b",
+        "#e5a922",
+        "#2d6a4f",
+        "#f4ebd9"
+      ],
+      "motifKeywords": [
+        "glossy lacquer bands",
+        "turned wooden silhouettes",
+        "bright primary rings"
+      ],
+      "patternType": "Smooth Turned Lacquer Bands"
+    },
+    "image": "/images/crafts/channapatna-toys.jpg",
+    "artisanId": "art_03",
+    "verificationStatus": "verified",
+    "submittedByUserId": "usr_artisan_03",
+    "views": 312,
+    "analysisMatchesCount": 14,
+    "createdAt": "2026-08-24T13:30:44.472Z",
+    "updatedAt": "2026-11-22T13:30:44.472Z"
+  },
+  {
+    "id": "prod_03",
+    "slug": "madhubani-painting",
+    "name": "Madhubani Painting",
+    "category": "Folk Painting",
+    "district": "Madhubani",
+    "state": "Bihar",
+    "coordinates": [
+      26.3537,
+      86.0717
+    ],
+    "odopDesignated": true,
+    "odopNotes": "ODOP heritage folk art of Madhubani and Mithila cluster, Bihar.",
+    "giStatus": "GI-Recognized Craft (Sample Reference)",
+    "giRecordId": "gi_03",
+    "materials": [
+      "Handmade Cotton Paper",
+      "Natural Mineral & Plant Pigments",
+      "Bamboo Nib & Rice Paste"
+    ],
+    "techniques": [
+      "Kachni Fine Linework",
+      "Bharni Color Filling",
+      "Double-Border Geometric Framing"
+    ],
+    "culturalSignificance": "Originating in Mithila wall murals, Madhubani art narrates nature, mythology, peacocks, fish, and sacred lotus geometry using mineral inks with zero unillustrated negative space.",
+    "visualSignature": {
+      "referenceColors": [
+        "#1e1e1e",
+        "#d64527",
+        "#eab308",
+        "#f5efe2"
+      ],
+      "motifKeywords": [
+        "double-line ink borders",
+        "peacock & lotus geometry",
+        "dense hatched infill"
+      ],
+      "patternType": "High-Contrast Line & Pigment Folk Art"
+    },
+    "image": "/images/crafts/madhubani-painting.jpg",
+    "artisanId": "art_04",
+    "verificationStatus": "verified",
+    "submittedByUserId": "usr_admin_01",
+    "views": 365,
+    "analysisMatchesCount": 17,
+    "createdAt": "2026-08-29T13:30:44.472Z",
+    "updatedAt": "2026-11-24T13:30:44.472Z"
+  },
+  {
+    "id": "prod_04",
+    "slug": "blue-pottery",
+    "name": "Blue Pottery",
+    "category": "Pottery & Ceramics",
+    "district": "Jaipur",
+    "state": "Rajasthan",
+    "coordinates": [
+      26.9124,
+      75.7873
+    ],
+    "odopDesignated": true,
+    "odopNotes": "Signature ODOP ceramic craft of Jaipur district, Rajasthan.",
+    "giStatus": "GI-Recognized Craft (Sample Reference)",
+    "giRecordId": "gi_04",
+    "materials": [
+      "Quartz Stone Powder",
+      "Powdered Glass (Kanch)",
+      "Multani Mitti & Cobalt Oxide"
+    ],
+    "techniques": [
+      "Clay-Free Quartz Molding",
+      "Cobalt & Copper Hand-Painting",
+      "Low-Temperature Glaze Firing"
+    ],
+    "culturalSignificance": "Uniquely made without regular clay, Jaipur Blue Pottery fuses Turko-Persian glazing traditions with Rajasthani botanical motifs in luminous cobalt, turquoise, and ivory.",
+    "visualSignature": {
+      "referenceColors": [
+        "#1d4ed8",
+        "#0ea5a4",
+        "#f8fafc"
+      ],
+      "motifKeywords": [
+        "cobalt floral arabesque",
+        "turquoise petal borders",
+        "glossy white quartz glaze"
+      ],
+      "patternType": "Glazed Cobalt Botanical Symmetry"
+    },
+    "image": "/images/crafts/blue-pottery.jpg",
+    "artisanId": "art_05",
+    "verificationStatus": "verified",
+    "submittedByUserId": "usr_admin_01",
+    "views": 389,
+    "analysisMatchesCount": 16,
+    "createdAt": "2026-09-03T13:30:44.472Z",
+    "updatedAt": "2026-11-25T13:30:44.472Z"
+  },
+  {
+    "id": "prod_05",
+    "slug": "pashmina-craft",
+    "name": "Pashmina Craft",
+    "category": "Handloom & Textiles",
+    "district": "Srinagar",
+    "state": "Jammu and Kashmir",
+    "coordinates": [
+      34.0837,
+      74.7973
+    ],
+    "odopDesignated": true,
+    "odopNotes": "Flagship ODOP fine wool heritage craft of Srinagar, Jammu and Kashmir.",
+    "giStatus": "GI-Recognized Craft (Sample Reference)",
+    "giRecordId": "gi_05",
+    "materials": [
+      "Changthangi Cashmere Down Fiber",
+      "Silk Embroidery Thread"
+    ],
+    "techniques": [
+      "Charkha Hand-Spinning",
+      "Wooden Pit-Loom Weaving",
+      "Sozni Needle Embroidery"
+    ],
+    "culturalSignificance": "Crafted from ultra-fine 12–16 micron Himalayan Changthangi goat fleece, authentic Kashmiri Pashmina combines featherweight warmth with months of delicate Sozni paisley needlework.",
+    "visualSignature": {
+      "referenceColors": [
+        "#ebe4d5",
+        "#786f64",
+        "#b8764f"
+      ],
+      "motifKeywords": [
+        "fine cashmere matte weave",
+        "delicate sozni paisley border",
+        "ivory charcoal wool"
+      ],
+      "patternType": "Fine Matte Wool with Embroidered Paisley Border"
+    },
+    "image": "/images/crafts/pashmina-craft.jpg",
+    "artisanId": "art_06",
+    "verificationStatus": "verified",
+    "submittedByUserId": "usr_admin_01",
+    "views": 294,
+    "analysisMatchesCount": 11,
+    "createdAt": "2026-09-08T13:30:44.472Z",
+    "updatedAt": "2026-11-26T13:30:44.472Z"
+  },
+  {
+    "id": "prod_06",
+    "slug": "kanchipuram-silk",
+    "name": "Kanchipuram Silk",
+    "category": "Handloom & Textiles",
+    "district": "Kanchipuram",
+    "state": "Tamil Nadu",
+    "coordinates": [
+      12.8342,
+      79.7036
+    ],
+    "odopDesignated": true,
+    "odopNotes": "Premier ODOP handloom silk saree cluster of Kanchipuram, Tamil Nadu.",
+    "giStatus": "GI-Recognized Craft (Sample Reference)",
+    "giRecordId": "gi_06",
+    "materials": [
+      "Three-Ply Mulberry Silk",
+      "Silver-Core Gold Electroplated Zari"
+    ],
+    "techniques": [
+      "Three-Shuttle Korvai Joinery",
+      "Adai Loom Border Weaving",
+      "Temple Spire Motif Loomwork"
+    ],
+    "culturalSignificance": "Renowned for structural durability and temple-inspired gopuram borders, Kanchipuram weaves interlock contrasting body and pallu sections using the arduous Korvai technique.",
+    "visualSignature": {
+      "referenceColors": [
+        "#0d6e73",
+        "#6b1d2f",
+        "#d9b343"
+      ],
+      "motifKeywords": [
+        "peacock teal & maroon contrast",
+        "gold temple border",
+        "rudraksha check weave"
+      ],
+      "patternType": "High-Contrast Contrast-Border Silk"
+    },
+    "image": "/images/crafts/kanchipuram-silk.jpg",
+    "artisanId": "art_02",
+    "verificationStatus": "verified",
+    "submittedByUserId": "usr_artisan_02",
+    "views": 348,
+    "analysisMatchesCount": 15,
+    "createdAt": "2026-09-11T13:30:44.472Z",
+    "updatedAt": "2026-11-27T13:30:44.472Z"
+  },
+  {
+    "id": "prod_07",
+    "slug": "saharanpur-wood-craft",
+    "name": "Saharanpur Wood Craft",
+    "category": "Woodcraft & Toys",
+    "district": "Saharanpur",
+    "state": "Uttar Pradesh",
+    "coordinates": [
+      29.968,
+      77.5552
+    ],
+    "odopDesignated": true,
+    "odopNotes": "Official ODOP wood carving craft of Saharanpur district, Uttar Pradesh.",
+    "giStatus": "GI-Recognized Craft (Sample Reference)",
+    "giRecordId": "gi_07",
+    "materials": [
+      "Seasoned Sheesham (Indian Rosewood)",
+      "Brass Wire Inlay",
+      "Natural Wax Polish"
+    ],
+    "techniques": [
+      "Pierced Jaali Lattice Carving",
+      "Relief Floral Chiselwork",
+      "Brass Tarkashi Inlay"
+    ],
+    "culturalSignificance": "Over four centuries old, Saharanpur woodworking blends Kashmiri and Mughal carved vine patterns with intricate open-work jaali screens and heirloom cabinetry.",
+    "visualSignature": {
+      "referenceColors": [
+        "#5b2e15",
+        "#3a1c0c",
+        "#c99b35"
+      ],
+      "motifKeywords": [
+        "carved rosewood jaali",
+        "symmetric floral lattice",
+        "brass corner inlay"
+      ],
+      "patternType": "Symmetric Carved Lattice Relief"
+    },
+    "image": "/images/crafts/saharanpur-wood.jpg",
+    "artisanId": "art_01",
+    "verificationStatus": "verified",
+    "submittedByUserId": "usr_admin_01",
+    "views": 240,
+    "analysisMatchesCount": 9,
+    "createdAt": "2026-09-17T13:30:44.472Z",
+    "updatedAt": "2026-11-23T13:30:44.472Z"
+  },
+  {
+    "id": "prod_08",
+    "slug": "dhokra-metal-craft",
+    "name": "Dhokra Metal Craft",
+    "category": "Metal Craft",
+    "district": "Bastar",
+    "state": "Chhattisgarh",
+    "coordinates": [
+      19.1071,
+      81.9535
+    ],
+    "odopDesignated": true,
+    "odopNotes": "Heritage non-ferrous lost-wax metal craft of Bastar & Kondagaon, Chhattisgarh.",
+    "giStatus": "GI-Recognized Craft (Sample Reference)",
+    "giRecordId": "gi_08",
+    "materials": [
+      "Recycled Brass & Bell Metal",
+      "Pure Beeswax",
+      "River Clay & Rice Husk Mold"
+    ],
+    "techniques": [
+      "Cire Perdue (Lost-Wax Casting)",
+      "Coiled Wax-Thread Detailing",
+      "Single-Use Clay Shell Firing"
+    ],
+    "culturalSignificance": "Practiced across India for over 4,000 years, Bastar Dhokra produces one-of-a-kind tribal figurines, lamps, and animals marked by unmistakable coiled-wire surface texture.",
+    "visualSignature": {
+      "referenceColors": [
+        "#b47d28",
+        "#5a3b10",
+        "#171b22"
+      ],
+      "motifKeywords": [
+        "coiled brass wire texture",
+        "antique bronze patina",
+        "tribal figurine silhouette"
+      ],
+      "patternType": "Textured Metallic Lost-Wax Sculpture"
+    },
+    "image": "/images/crafts/dhokra-metal.jpg",
+    "artisanId": "art_07",
+    "verificationStatus": "verified",
+    "submittedByUserId": "usr_admin_01",
+    "views": 276,
+    "analysisMatchesCount": 12,
+    "createdAt": "2026-09-23T13:30:44.472Z",
+    "updatedAt": "2026-11-28T13:30:44.472Z"
+  },
+  {
+    "id": "prod_09",
+    "slug": "pochampally-ikat",
+    "name": "Pochampally Ikat",
+    "category": "Handloom & Textiles",
+    "district": "Yadadri Bhuvanagiri",
+    "state": "Telangana",
+    "coordinates": [
+      17.3457,
+      78.8184
+    ],
+    "odopDesignated": true,
+    "odopNotes": "Iconic ODOP double-ikat handloom cluster of Bhoodan Pochampally, Telangana.",
+    "giStatus": "GI-Recognized Craft (Sample Reference)",
+    "giRecordId": "gi_09",
+    "materials": [
+      "Combed Cotton & Mulberry Silk",
+      "Natural & Vat Resist Dyes"
+    ],
+    "techniques": [
+      "Warp & Weft Tie-Dye Resist (Pagdu Bandhu)",
+      "Double-Ikat Loom Alignment"
+    ],
+    "culturalSignificance": "Recognized globally for mathematical precision, Pochampally artisans tie-dye yarn bundles before weaving so feathered diamond and geometric patterns emerge cleanly on the loom.",
+    "visualSignature": {
+      "referenceColors": [
+        "#1b365d",
+        "#b8432b",
+        "#f8f2e4"
+      ],
+      "motifKeywords": [
+        "feathered geometric diamonds",
+        "double ikat indigo rust grid",
+        "selvedge zari line"
+      ],
+      "patternType": "Geometric Resist-Dyed Grid"
+    },
+    "image": "/images/crafts/pochampally-ikat.jpg",
+    "artisanId": "art_02",
+    "verificationStatus": "verified",
+    "submittedByUserId": "usr_artisan_02",
+    "views": 263,
+    "analysisMatchesCount": 10,
+    "createdAt": "2026-09-27T13:30:44.472Z",
+    "updatedAt": "2026-11-29T13:30:44.472Z"
+  },
+  {
+    "id": "prod_10",
+    "slug": "kolhapuri-chappal",
+    "name": "Kolhapuri Chappal",
+    "category": "Leather Craft",
+    "district": "Kolhapur",
+    "state": "Maharashtra",
+    "coordinates": [
+      16.705,
+      74.2433
+    ],
+    "odopDesignated": true,
+    "odopNotes": "ODOP handcrafted vegetable-tanned leather footwear of Kolhapur, Maharashtra.",
+    "giStatus": "GI-Recognized Craft (Sample Reference)",
+    "giRecordId": "gi_10",
+    "materials": [
+      "Vegetable-Tanned Buffalo & Goat Leather",
+      "Raw Leather Thong Stitching (No Nails)"
+    ],
+    "techniques": [
+      "Babul & Hirda Bark Pit Tanning",
+      "Hand-Braided Veni Strap Weaving",
+      "Hand-Awl Leather Stitching"
+    ],
+    "culturalSignificance": "Celebrated for zero-nail construction and heat-dissipating vegetable-tanned leather, authentic Kolhapuri chappals use hand-braided straps and traditional leather cord stitching.",
+    "visualSignature": {
+      "referenceColors": [
+        "#914d22",
+        "#c6864a",
+        "#e3d3b8"
+      ],
+      "motifKeywords": [
+        "hand-braided leather strap",
+        "toe ring loop",
+        "saddle-stitched leather sole"
+      ],
+      "patternType": "Vegetable-Tanned Braided Footwear"
+    },
+    "image": "/images/crafts/kolhapuri-chappal.jpg",
+    "artisanId": "art_03",
+    "verificationStatus": "verified",
+    "submittedByUserId": "usr_admin_01",
+    "views": 251,
+    "analysisMatchesCount": 8,
+    "createdAt": "2026-10-01T13:30:44.472Z",
+    "updatedAt": "2026-11-30T13:30:44.472Z"
+  },
+  {
+    "id": "prod_11",
+    "slug": "varanasi-tanchoi-brocade-stole",
+    "name": "Varanasi Tanchoi Brocade Stole",
+    "category": "Handloom & Textiles",
+    "district": "Varanasi",
+    "state": "Uttar Pradesh",
+    "coordinates": [
+      25.324,
+      82.989
+    ],
+    "odopDesignated": true,
+    "odopNotes": "Artisan-submitted handloom silk brocade stole pending final cluster review.",
+    "giStatus": "GI-Recognized Craft (Sample Reference)",
+    "giRecordId": "gi_01",
+    "materials": [
+      "Twisted Mulberry Silk",
+      "Resham Satin Weft"
+    ],
+    "techniques": [
+      "Satin-Base Tanchoi Weaving",
+      "No-Float Reverse Finishing"
+    ],
+    "culturalSignificance": "Tanchoi weaves employ extra silk wefts for fluid, satin-smooth patterns without loose threads on the reverse side.",
+    "visualSignature": {
+      "referenceColors": [
+        "#8b1e24",
+        "#d4af37",
+        "#3a1414"
+      ],
+      "motifKeywords": [
+        "satin brocade sheen",
+        "dense floral vine"
+      ],
+      "patternType": "Dense Brocade Floral Weave"
+    },
+    "image": "/images/crafts/banarasi-saree.jpg",
+    "artisanId": "art_01",
+    "verificationStatus": "pending",
+    "submittedByUserId": "usr_artisan_01",
+    "views": 42,
+    "analysisMatchesCount": 2,
+    "createdAt": "2026-11-27T13:30:44.472Z",
+    "updatedAt": "2026-11-27T13:30:44.472Z"
+  }
+]

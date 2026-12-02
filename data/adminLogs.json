@@ -1,0 +1,22 @@
+[
+  {
+    "id": "log_01",
+    "adminId": "usr_admin_01",
+    "adminName": "Dr. Ananya Deshmukh",
+    "action": "SEED_DATABASE",
+    "targetType": "system",
+    "targetId": "initial_seed",
+    "details": "Initialized CraftSure AI demonstration dataset with 10 ODOP crafts and GI reference records.",
+    "createdAt": "2026-10-03T13:30:44.472Z"
+  },
+  {
+    "id": "log_02",
+    "adminId": "usr_admin_01",
+    "adminName": "Dr. Ananya Deshmukh",
+    "action": "REVIEW_ANALYSIS",
+    "targetType": "imageAnalyses",
+    "targetId": "ANL-2026-1002",
+    "details": "Confirmed visual reference alignment note on Jaipur Blue Pottery analysis.",
+    "createdAt": "2026-11-02T13:30:44.472Z"
+  }
+]

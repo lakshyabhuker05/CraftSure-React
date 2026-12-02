@@ -1,0 +1,142 @@
+[
+  {
+    "id": "odop_01",
+    "productId": "prod_01",
+    "productName": "Banarasi Saree",
+    "district": "Varanasi",
+    "state": "Uttar Pradesh",
+    "category": "Handloom & Textiles",
+    "clusterFocus": "Flagship ODOP silk textile heritage product of Varanasi district.",
+    "coordinates": [
+      25.3176,
+      82.9739
+    ],
+    "giRecordId": "gi_01"
+  },
+  {
+    "id": "odop_02",
+    "productId": "prod_02",
+    "productName": "Channapatna Toys",
+    "district": "Ramanagara",
+    "state": "Karnataka",
+    "category": "Woodcraft & Toys",
+    "clusterFocus": "ODOP wooden craft cluster centered in Channapatna, Ramanagara district.",
+    "coordinates": [
+      12.6518,
+      77.2067
+    ],
+    "giRecordId": "gi_02"
+  },
+  {
+    "id": "odop_03",
+    "productId": "prod_03",
+    "productName": "Madhubani Painting",
+    "district": "Madhubani",
+    "state": "Bihar",
+    "category": "Folk Painting",
+    "clusterFocus": "ODOP heritage folk art of Madhubani and Mithila cluster, Bihar.",
+    "coordinates": [
+      26.3537,
+      86.0717
+    ],
+    "giRecordId": "gi_03"
+  },
+  {
+    "id": "odop_04",
+    "productId": "prod_04",
+    "productName": "Blue Pottery",
+    "district": "Jaipur",
+    "state": "Rajasthan",
+    "category": "Pottery & Ceramics",
+    "clusterFocus": "Signature ODOP ceramic craft of Jaipur district, Rajasthan.",
+    "coordinates": [
+      26.9124,
+      75.7873
+    ],
+    "giRecordId": "gi_04"
+  },
+  {
+    "id": "odop_05",
+    "productId": "prod_05",
+    "productName": "Pashmina Craft",
+    "district": "Srinagar",
+    "state": "Jammu and Kashmir",
+    "category": "Handloom & Textiles",
+    "clusterFocus": "Flagship ODOP fine wool heritage craft of Srinagar, Jammu and Kashmir.",
+    "coordinates": [
+      34.0837,
+      74.7973
+    ],
+    "giRecordId": "gi_05"
+  },
+  {
+    "id": "odop_06",
+    "productId": "prod_06",
+    "productName": "Kanchipuram Silk",
+    "district": "Kanchipuram",
+    "state": "Tamil Nadu",
+    "category": "Handloom & Textiles",
+    "clusterFocus": "Premier ODOP handloom silk saree cluster of Kanchipuram, Tamil Nadu.",
+    "coordinates": [
+      12.8342,
+      79.7036
+    ],
+    "giRecordId": "gi_06"
+  },
+  {
+    "id": "odop_07",
+    "productId": "prod_07",
+    "productName": "Saharanpur Wood Craft",
+    "district": "Saharanpur",
+    "state": "Uttar Pradesh",
+    "category": "Woodcraft & Toys",
+    "clusterFocus": "Official ODOP wood carving craft of Saharanpur district, Uttar Pradesh.",
+    "coordinates": [
+      29.968,
+      77.5552
+    ],
+    "giRecordId": "gi_07"
+  },
+  {
+    "id": "odop_08",
+    "productId": "prod_08",
+    "productName": "Dhokra Metal Craft",
+    "district": "Bastar",
+    "state": "Chhattisgarh",
+    "category": "Metal Craft",
+    "clusterFocus": "Heritage non-ferrous lost-wax metal craft of Bastar & Kondagaon, Chhattisgarh.",
+    "coordinates": [
+      19.1071,
+      81.9535
+    ],
+    "giRecordId": "gi_08"
+  },
+  {
+    "id": "odop_09",
+    "productId": "prod_09",
+    "productName": "Pochampally Ikat",
+    "district": "Yadadri Bhuvanagiri",
+    "state": "Telangana",
+    "category": "Handloom & Textiles",
+    "clusterFocus": "Iconic ODOP double-ikat handloom cluster of Bhoodan Pochampally, Telangana.",
+    "coordinates": [
+      17.3457,
+      78.8184
+    ],
+    "giRecordId": "gi_09"
+  },
+  {
+    "id": "odop_10",
+    "productId": "prod_10",
+    "productName": "Kolhapuri Chappal",
+    "district": "Kolhapur",
+    "state": "Maharashtra",
+    "category": "Leather Craft",
+    "clusterFocus": "ODOP handcrafted vegetable-tanned leather footwear of Kolhapur, Maharashtra.",
+    "coordinates": [
+      16.705,
+      74.2433
+    ],
+    "giRecordId": "gi_10"
+  }
+]
